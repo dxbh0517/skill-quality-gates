@@ -3,7 +3,7 @@
 # Update pinned revs with: pre-commit autoupdate
 repos:
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.17.7              # run `pre-commit autoupdate`
+    rev: v0.14.0              # run `pre-commit autoupdate`
     hooks:
       - id: ruff-check
         args: [--fix]
